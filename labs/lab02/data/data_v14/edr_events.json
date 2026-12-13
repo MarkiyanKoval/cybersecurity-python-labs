@@ -1,0 +1,2592 @@
+[
+  {
+    "AlertID": "EDR-00001",
+    "Timestamp": "2026-12-07T00:05:02",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00002",
+    "Timestamp": "2026-12-07T00:42:34",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00003",
+    "Timestamp": "2026-12-07T01:29:23",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00004",
+    "Timestamp": "2026-12-07T01:32:40",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Exploit.CVE-2021-44228",
+    "Severity": "High",
+    "ActionTaken": "Allowed by Policy"
+  },
+  {
+    "AlertID": "EDR-00005",
+    "Timestamp": "2026-12-07T01:49:39",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00006",
+    "Timestamp": "2026-12-07T02:09:56",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00007",
+    "Timestamp": "2026-12-07T02:45:45",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00008",
+    "Timestamp": "2026-12-07T03:01:42",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Backdoor.Agent",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00009",
+    "Timestamp": "2026-12-07T04:02:48",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Exploit.CVE-2021-44228",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00010",
+    "Timestamp": "2026-12-07T04:11:17",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00011",
+    "Timestamp": "2026-12-07T04:15:39",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00012",
+    "Timestamp": "2026-12-07T04:35:43",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Detected Only"
+  },
+  {
+    "AlertID": "EDR-00013",
+    "Timestamp": "2026-12-07T04:35:48",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00014",
+    "Timestamp": "2026-12-07T04:44:22",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00015",
+    "Timestamp": "2026-12-07T05:01:31",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00016",
+    "Timestamp": "2026-12-07T05:07:03",
+    "Hostname": "WS-MARKETING-03",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00017",
+    "Timestamp": "2026-12-07T05:43:35",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00018",
+    "Timestamp": "2026-12-07T06:43:11",
+    "Hostname": "WS-MARKETING-03",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00019",
+    "Timestamp": "2026-12-07T06:57:57",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00020",
+    "Timestamp": "2026-12-07T07:03:53",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00021",
+    "Timestamp": "2026-12-07T07:15:17",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00022",
+    "Timestamp": "2026-12-07T07:23:20",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00023",
+    "Timestamp": "2026-12-07T07:55:13",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00024",
+    "Timestamp": "2026-12-07T08:27:04",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00025",
+    "Timestamp": "2026-12-07T08:37:37",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00026",
+    "Timestamp": "2026-12-07T09:42:13",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00027",
+    "Timestamp": "2026-12-07T09:51:26",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00028",
+    "Timestamp": "2026-12-07T09:55:17",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00029",
+    "Timestamp": "2026-12-07T10:14:28",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00030",
+    "Timestamp": "2026-12-07T10:58:00",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00031",
+    "Timestamp": "2026-12-07T11:44:24",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00032",
+    "Timestamp": "2026-12-07T11:51:59",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00033",
+    "Timestamp": "2026-12-07T12:01:28",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00034",
+    "Timestamp": "2026-12-07T12:44:40",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00035",
+    "Timestamp": "2026-12-07T12:46:06",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00036",
+    "Timestamp": "2026-12-07T13:44:49",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Trojan.QakBot",
+    "Severity": "High",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00037",
+    "Timestamp": "2026-12-07T14:20:53",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00038",
+    "Timestamp": "2026-12-07T14:22:36",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00039",
+    "Timestamp": "2026-12-07T15:32:00",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00040",
+    "Timestamp": "2026-12-07T16:04:34",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00041",
+    "Timestamp": "2026-12-07T16:38:56",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00042",
+    "Timestamp": "2026-12-07T16:51:38",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00043",
+    "Timestamp": "2026-12-07T17:08:24",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00044",
+    "Timestamp": "2026-12-07T17:13:32",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Exploit.CVE-2021-44228",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00045",
+    "Timestamp": "2026-12-07T17:21:12",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00046",
+    "Timestamp": "2026-12-07T17:38:55",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00047",
+    "Timestamp": "2026-12-07T17:46:14",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00048",
+    "Timestamp": "2026-12-07T18:55:04",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00049",
+    "Timestamp": "2026-12-07T19:10:43",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00050",
+    "Timestamp": "2026-12-07T19:11:14",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-90001",
+    "Timestamp": "2026-12-08T25:61:00",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Trojan.Generic",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00051",
+    "Timestamp": "2026-12-07T19:15:09",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00052",
+    "Timestamp": "2026-12-07T19:16:25",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00053",
+    "Timestamp": "2026-12-07T19:27:02",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00054",
+    "Timestamp": "2026-12-07T19:41:14",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00055",
+    "Timestamp": "2026-12-07T20:50:20",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00056",
+    "Timestamp": "2026-12-07T21:20:39",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00057",
+    "Timestamp": "2026-12-07T22:18:19",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00058",
+    "Timestamp": "2026-12-07T22:37:38",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00059",
+    "Timestamp": "2026-12-07T23:08:47",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00060",
+    "Timestamp": "2026-12-07T23:18:51",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00061",
+    "Timestamp": "2026-12-07T23:27:16",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Trojan.Emotet",
+    "Severity": "High",
+    "ActionTaken": "Active / Block Failed"
+  },
+  {
+    "AlertID": "EDR-00062",
+    "Timestamp": "2026-12-08T00:04:13",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00063",
+    "Timestamp": "2026-12-08T00:24:06",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00064",
+    "Timestamp": "2026-12-08T00:28:32",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00065",
+    "Timestamp": "2026-12-08T00:42:35",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00066",
+    "Timestamp": "2026-12-08T00:45:20",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00067",
+    "Timestamp": "2026-12-08T01:01:36",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00068",
+    "Timestamp": "2026-12-08T02:13:16",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00069",
+    "Timestamp": "2026-12-08T02:45:38",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00070",
+    "Timestamp": "2026-12-08T03:37:35",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00071",
+    "Timestamp": "2026-12-08T04:37:11",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00072",
+    "Timestamp": "2026-12-08T05:33:03",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00073",
+    "Timestamp": "2026-12-08T06:25:31",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00074",
+    "Timestamp": "2026-12-08T06:37:15",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00075",
+    "Timestamp": "2026-12-08T06:48:38",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00076",
+    "Timestamp": "2026-12-08T07:07:08",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00077",
+    "Timestamp": "2026-12-08T07:36:33",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00078",
+    "Timestamp": "2026-12-08T09:30:04",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00079",
+    "Timestamp": "2026-12-08T09:49:54",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00080",
+    "Timestamp": "2026-12-08T09:58:31",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00081",
+    "Timestamp": "2026-12-08T11:20:45",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00082",
+    "Timestamp": "2026-12-08T11:32:11",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00083",
+    "Timestamp": "2026-12-08T11:36:13",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00084",
+    "Timestamp": "2026-12-08T11:50:20",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00085",
+    "Timestamp": "2026-12-08T12:08:33",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00086",
+    "Timestamp": "2026-12-08T12:12:18",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Trojan.Emotet",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00087",
+    "Timestamp": "2026-12-08T12:23:00",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Detected Only"
+  },
+  {
+    "AlertID": "EDR-00088",
+    "Timestamp": "2026-12-08T12:55:50",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00089",
+    "Timestamp": "2026-12-08T13:17:24",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00090",
+    "Timestamp": "2026-12-08T14:22:50",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Backdoor.Agent",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00091",
+    "Timestamp": "2026-12-08T15:44:25",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Allowed by Policy"
+  },
+  {
+    "AlertID": "EDR-00092",
+    "Timestamp": "2026-12-08T16:53:58",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00093",
+    "Timestamp": "2026-12-08T16:58:00",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00094",
+    "Timestamp": "2026-12-08T18:26:04",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Ignored by User"
+  },
+  {
+    "AlertID": "EDR-00095",
+    "Timestamp": "2026-12-08T18:31:54",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00096",
+    "Timestamp": "2026-12-08T18:48:48",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00097",
+    "Timestamp": "2026-12-08T19:48:27",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Detected Only"
+  },
+  {
+    "AlertID": "EDR-00098",
+    "Timestamp": "2026-12-08T19:49:41",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00099",
+    "Timestamp": "2026-12-08T20:39:14",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00100",
+    "Timestamp": "2026-12-08T21:04:40",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Backdoor.Agent",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00101",
+    "Timestamp": "2026-12-08T23:00:03",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00102",
+    "Timestamp": "2026-12-08T23:01:51",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00103",
+    "Timestamp": "2026-12-08T23:19:01",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00104",
+    "Timestamp": "2026-12-08T23:46:55",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00105",
+    "Timestamp": "2026-12-09T00:33:04",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00106",
+    "Timestamp": "2026-12-09T00:38:21",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00107",
+    "Timestamp": "2026-12-09T00:41:36",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00108",
+    "Timestamp": "2026-12-09T01:08:07",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00109",
+    "Timestamp": "2026-12-09T01:18:20",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00110",
+    "Timestamp": "2026-12-09T01:25:34",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00111",
+    "Timestamp": "2026-12-09T02:11:14",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00112",
+    "Timestamp": "2026-12-09T02:11:46",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00113",
+    "Timestamp": "2026-12-09T03:13:29",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00114",
+    "Timestamp": "2026-12-09T03:14:10",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00115",
+    "Timestamp": "2026-12-09T03:56:27",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00116",
+    "Timestamp": "2026-12-09T04:08:32",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00117",
+    "Timestamp": "2026-12-09T04:31:35",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Ignored by User"
+  },
+  {
+    "AlertID": "EDR-00118",
+    "Timestamp": "2026-12-09T04:42:26",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00119",
+    "Timestamp": "2026-12-09T04:59:08",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-90002",
+    "Timestamp": "2026-12-09T10:00:00",
+    "Hostname": "WS HR 02;rm -rf",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00120",
+    "Timestamp": "2026-12-09T05:02:12",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00121",
+    "Timestamp": "2026-12-09T05:44:22",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00122",
+    "Timestamp": "2026-12-09T05:52:05",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00123",
+    "Timestamp": "2026-12-09T06:05:06",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00124",
+    "Timestamp": "2026-12-09T06:56:58",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00125",
+    "Timestamp": "2026-12-09T07:09:49",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00126",
+    "Timestamp": "2026-12-09T07:56:24",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Detected Only"
+  },
+  {
+    "AlertID": "EDR-00127",
+    "Timestamp": "2026-12-09T08:26:43",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00128",
+    "Timestamp": "2026-12-09T08:29:28",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00129",
+    "Timestamp": "2026-12-09T08:30:36",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00130",
+    "Timestamp": "2026-12-09T08:39:40",
+    "Hostname": "WS-MARKETING-03",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00131",
+    "Timestamp": "2026-12-09T09:21:09",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Ransom.LockBit",
+    "Severity": "Critical",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00132",
+    "Timestamp": "2026-12-09T09:52:34",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00133",
+    "Timestamp": "2026-12-09T09:54:23",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00134",
+    "Timestamp": "2026-12-09T09:55:36",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00135",
+    "Timestamp": "2026-12-09T10:13:09",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00136",
+    "Timestamp": "2026-12-09T10:15:42",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00137",
+    "Timestamp": "2026-12-09T10:47:22",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Backdoor.Agent",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00138",
+    "Timestamp": "2026-12-09T11:30:18",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00139",
+    "Timestamp": "2026-12-09T12:24:07",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00140",
+    "Timestamp": "2026-12-09T12:25:44",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Ignored by User"
+  },
+  {
+    "AlertID": "EDR-00141",
+    "Timestamp": "2026-12-09T13:38:55",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00142",
+    "Timestamp": "2026-12-09T13:54:05",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00143",
+    "Timestamp": "2026-12-09T14:25:07",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00144",
+    "Timestamp": "2026-12-09T14:30:56",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00145",
+    "Timestamp": "2026-12-09T15:51:16",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00146",
+    "Timestamp": "2026-12-09T15:55:22",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00147",
+    "Timestamp": "2026-12-09T16:02:18",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00148",
+    "Timestamp": "2026-12-09T16:17:03",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Trojan.QakBot",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00149",
+    "Timestamp": "2026-12-09T16:47:13",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00150",
+    "Timestamp": "2026-12-09T17:10:49",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00151",
+    "Timestamp": "2026-12-09T17:25:28",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Trojan.Emotet",
+    "Severity": "High",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00152",
+    "Timestamp": "2026-12-09T17:29:54",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Backdoor.CobaltStrike",
+    "Severity": "Critical",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00153",
+    "Timestamp": "2026-12-09T17:46:30",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00154",
+    "Timestamp": "2026-12-09T18:01:52",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00155",
+    "Timestamp": "2026-12-09T18:15:02",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00156",
+    "Timestamp": "2026-12-09T18:21:34",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00157",
+    "Timestamp": "2026-12-09T18:43:51",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00158",
+    "Timestamp": "2026-12-09T19:07:18",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00159",
+    "Timestamp": "2026-12-09T19:39:22",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00160",
+    "Timestamp": "2026-12-09T19:51:49",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00161",
+    "Timestamp": "2026-12-09T20:37:15",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00162",
+    "Timestamp": "2026-12-09T20:40:09",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00163",
+    "Timestamp": "2026-12-09T21:55:32",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Ignored by User"
+  },
+  {
+    "AlertID": "EDR-00164",
+    "Timestamp": "2026-12-09T22:04:58",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00165",
+    "Timestamp": "2026-12-09T22:35:42",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Trojan.Emotet",
+    "Severity": "High",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00166",
+    "Timestamp": "2026-12-09T22:39:54",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00167",
+    "Timestamp": "2026-12-09T22:54:24",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00168",
+    "Timestamp": "2026-12-09T23:18:52",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00169",
+    "Timestamp": "2026-12-09T23:39:21",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00170",
+    "Timestamp": "2026-12-09T23:53:50",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00171",
+    "Timestamp": "2026-12-10T01:11:44",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00172",
+    "Timestamp": "2026-12-10T01:28:20",
+    "Hostname": "WS-MARKETING-03",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00173",
+    "Timestamp": "2026-12-10T01:38:30",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00174",
+    "Timestamp": "2026-12-10T02:00:17",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Ignored by User"
+  },
+  {
+    "AlertID": "EDR-00175",
+    "Timestamp": "2026-12-10T02:28:59",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00176",
+    "Timestamp": "2026-12-10T02:35:21",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Detected Only"
+  },
+  {
+    "AlertID": "EDR-00177",
+    "Timestamp": "2026-12-10T04:15:31",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00178",
+    "Timestamp": "2026-12-10T05:08:07",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00179",
+    "Timestamp": "2026-12-10T05:44:12",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00180",
+    "Timestamp": "2026-12-10T07:58:56",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00181",
+    "Timestamp": "2026-12-10T08:10:29",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00182",
+    "Timestamp": "2026-12-10T08:27:57",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00183",
+    "Timestamp": "2026-12-10T08:30:05",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00184",
+    "Timestamp": "2026-12-10T09:10:45",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00185",
+    "Timestamp": "2026-12-10T09:16:34",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00186",
+    "Timestamp": "2026-12-10T09:42:29",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00187",
+    "Timestamp": "2026-12-10T09:43:05",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Allowed by Policy"
+  },
+  {
+    "AlertID": "EDR-00188",
+    "Timestamp": "2026-12-10T09:49:00",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00189",
+    "Timestamp": "2026-12-10T10:52:48",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00190",
+    "Timestamp": "2026-12-10T11:05:46",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00191",
+    "Timestamp": "2026-12-10T11:24:02",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00192",
+    "Timestamp": "2026-12-10T11:27:10",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00193",
+    "Timestamp": "2026-12-10T12:02:02",
+    "Hostname": "WS-MARKETING-03",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00194",
+    "Timestamp": "2026-12-10T12:06:41",
+    "Hostname": "WS-MARKETING-03",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00195",
+    "Timestamp": "2026-12-10T12:07:06",
+    "Hostname": "WS-MARKETING-03",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00196",
+    "Timestamp": "2026-12-10T12:09:38",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00197",
+    "Timestamp": "2026-12-10T12:17:27",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00198",
+    "Timestamp": "2026-12-10T13:41:26",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-90003",
+    "Timestamp": "2026-12-10T11:30:00",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Severe",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00199",
+    "Timestamp": "2026-12-10T13:56:46",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00200",
+    "Timestamp": "2026-12-10T14:03:41",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00201",
+    "Timestamp": "2026-12-10T14:36:00",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00202",
+    "Timestamp": "2026-12-10T14:51:43",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Ignored by User"
+  },
+  {
+    "AlertID": "EDR-00203",
+    "Timestamp": "2026-12-10T14:53:03",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00204",
+    "Timestamp": "2026-12-10T15:07:20",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00205",
+    "Timestamp": "2026-12-10T15:43:25",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00206",
+    "Timestamp": "2026-12-10T16:19:45",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00207",
+    "Timestamp": "2026-12-10T16:55:13",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00208",
+    "Timestamp": "2026-12-10T18:08:29",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00209",
+    "Timestamp": "2026-12-10T18:25:18",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00210",
+    "Timestamp": "2026-12-10T19:01:54",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00211",
+    "Timestamp": "2026-12-10T19:26:41",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00212",
+    "Timestamp": "2026-12-10T19:31:11",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00213",
+    "Timestamp": "2026-12-10T19:51:08",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00214",
+    "Timestamp": "2026-12-10T20:07:27",
+    "Hostname": "WS-MARKETING-03",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00215",
+    "Timestamp": "2026-12-10T20:26:52",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00216",
+    "Timestamp": "2026-12-10T20:28:00",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00217",
+    "Timestamp": "2026-12-10T20:43:02",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00218",
+    "Timestamp": "2026-12-10T22:13:29",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00219",
+    "Timestamp": "2026-12-10T22:59:05",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00220",
+    "Timestamp": "2026-12-10T23:35:19",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00221",
+    "Timestamp": "2026-12-11T00:03:43",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00222",
+    "Timestamp": "2026-12-11T00:28:14",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00223",
+    "Timestamp": "2026-12-11T00:34:49",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00224",
+    "Timestamp": "2026-12-11T00:37:48",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00225",
+    "Timestamp": "2026-12-11T01:54:12",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Trojan.QakBot",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00226",
+    "Timestamp": "2026-12-11T02:06:16",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00227",
+    "Timestamp": "2026-12-11T03:03:01",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00228",
+    "Timestamp": "2026-12-11T03:07:04",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00229",
+    "Timestamp": "2026-12-11T03:07:07",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00230",
+    "Timestamp": "2026-12-11T03:23:55",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00231",
+    "Timestamp": "2026-12-11T03:56:05",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00232",
+    "Timestamp": "2026-12-11T05:11:59",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00233",
+    "Timestamp": "2026-12-11T06:02:00",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00234",
+    "Timestamp": "2026-12-11T06:30:42",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00235",
+    "Timestamp": "2026-12-11T06:38:21",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00236",
+    "Timestamp": "2026-12-11T06:48:15",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00237",
+    "Timestamp": "2026-12-11T07:17:33",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00238",
+    "Timestamp": "2026-12-11T07:30:49",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00239",
+    "Timestamp": "2026-12-11T08:00:37",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00240",
+    "Timestamp": "2026-12-11T08:09:09",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00241",
+    "Timestamp": "2026-12-11T08:29:53",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00242",
+    "Timestamp": "2026-12-11T08:36:30",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00243",
+    "Timestamp": "2026-12-11T10:20:17",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00244",
+    "Timestamp": "2026-12-11T10:20:47",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00245",
+    "Timestamp": "2026-12-11T11:03:40",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Ransom.LockBit",
+    "Severity": "Critical",
+    "ActionTaken": "Pending Reboot"
+  },
+  {
+    "AlertID": "EDR-00246",
+    "Timestamp": "2026-12-11T11:26:14",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00247",
+    "Timestamp": "2026-12-11T13:59:05",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Win32.Trojan.Ransomware",
+    "Severity": "Critical",
+    "ActionTaken": "Active / Block Failed"
+  },
+  {
+    "AlertID": "EDR-00248",
+    "Timestamp": "2026-12-11T14:18:46",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00249",
+    "Timestamp": "2026-12-11T14:42:42",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00250",
+    "Timestamp": "2026-12-11T14:50:46",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00251",
+    "Timestamp": "2026-12-11T14:52:22",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00252",
+    "Timestamp": "2026-12-11T15:00:48",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00253",
+    "Timestamp": "2026-12-11T15:32:28",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00254",
+    "Timestamp": "2026-12-11T15:42:29",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00255",
+    "Timestamp": "2026-12-11T16:38:25",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Ignored by User"
+  },
+  {
+    "AlertID": "EDR-00256",
+    "Timestamp": "2026-12-11T16:39:24",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00257",
+    "Timestamp": "2026-12-11T16:39:25",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-90004",
+    "Timestamp": "2026-12-11T09:15:00",
+    "Hostname": "WS-SALES-11",
+    "Severity": "Low"
+  },
+  {
+    "AlertID": "EDR-00258",
+    "Timestamp": "2026-12-11T16:48:27",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00259",
+    "Timestamp": "2026-12-11T17:54:02",
+    "Hostname": "WS-MARKETING-03",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00260",
+    "Timestamp": "2026-12-11T18:27:04",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00261",
+    "Timestamp": "2026-12-11T19:27:23",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00262",
+    "Timestamp": "2026-12-11T20:10:43",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00263",
+    "Timestamp": "2026-12-11T21:26:57",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00264",
+    "Timestamp": "2026-12-11T21:45:19",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00265",
+    "Timestamp": "2026-12-11T22:11:31",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00266",
+    "Timestamp": "2026-12-11T22:11:56",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00267",
+    "Timestamp": "2026-12-11T22:17:42",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00268",
+    "Timestamp": "2026-12-11T22:40:39",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00269",
+    "Timestamp": "2026-12-11T22:43:37",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00270",
+    "Timestamp": "2026-12-11T22:55:01",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00271",
+    "Timestamp": "2026-12-12T00:23:42",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Trojan.QakBot",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00272",
+    "Timestamp": "2026-12-12T00:54:44",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00273",
+    "Timestamp": "2026-12-12T00:56:06",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00274",
+    "Timestamp": "2026-12-12T01:03:32",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Allowed by Policy"
+  },
+  {
+    "AlertID": "EDR-00275",
+    "Timestamp": "2026-12-12T02:43:07",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00276",
+    "Timestamp": "2026-12-12T03:37:44",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00277",
+    "Timestamp": "2026-12-12T03:46:09",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00278",
+    "Timestamp": "2026-12-12T04:03:09",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00279",
+    "Timestamp": "2026-12-12T04:23:06",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00280",
+    "Timestamp": "2026-12-12T04:43:20",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00281",
+    "Timestamp": "2026-12-12T05:17:14",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Worm.AutoRun",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00282",
+    "Timestamp": "2026-12-12T05:57:09",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Trojan.Emotet",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00283",
+    "Timestamp": "2026-12-12T06:36:49",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00284",
+    "Timestamp": "2026-12-12T06:37:12",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00285",
+    "Timestamp": "2026-12-12T06:49:17",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Win32.Trojan.Ransomware",
+    "Severity": "Critical",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00286",
+    "Timestamp": "2026-12-12T06:59:20",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00287",
+    "Timestamp": "2026-12-12T06:59:42",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00288",
+    "Timestamp": "2026-12-12T07:21:12",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00289",
+    "Timestamp": "2026-12-12T08:03:42",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00290",
+    "Timestamp": "2026-12-12T08:05:37",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00291",
+    "Timestamp": "2026-12-12T10:00:25",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00292",
+    "Timestamp": "2026-12-12T10:37:35",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00293",
+    "Timestamp": "2026-12-12T11:10:23",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00294",
+    "Timestamp": "2026-12-12T11:21:19",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00295",
+    "Timestamp": "2026-12-12T11:28:00",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00296",
+    "Timestamp": "2026-12-12T13:24:31",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00297",
+    "Timestamp": "2026-12-12T13:35:20",
+    "Hostname": "SERVER-DB-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00298",
+    "Timestamp": "2026-12-12T13:37:55",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00299",
+    "Timestamp": "2026-12-12T13:56:15",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00300",
+    "Timestamp": "2026-12-12T14:03:54",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00301",
+    "Timestamp": "2026-12-12T14:24:04",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Trojan.Downloader.Generic",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00302",
+    "Timestamp": "2026-12-12T14:33:22",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00303",
+    "Timestamp": "2026-12-12T14:39:49",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "EICAR-Test-File",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00304",
+    "Timestamp": "2026-12-12T15:11:37",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00305",
+    "Timestamp": "2026-12-12T15:36:21",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00306",
+    "Timestamp": "2026-12-12T15:53:30",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00307",
+    "Timestamp": "2026-12-12T16:15:39",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00308",
+    "Timestamp": "2026-12-12T16:20:01",
+    "Hostname": "WS-DEV-07",
+    "ThreatName": "Trojan.QakBot",
+    "Severity": "High",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00309",
+    "Timestamp": "2026-12-12T16:22:13",
+    "Hostname": "WS-HR-02",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00310",
+    "Timestamp": "2026-12-12T19:43:15",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00311",
+    "Timestamp": "2026-12-12T19:53:55",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "Tracking.Cookie",
+    "Severity": "Low",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00312",
+    "Timestamp": "2026-12-12T20:07:55",
+    "Hostname": "WS-SUPPORT-15",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00313",
+    "Timestamp": "2026-12-12T20:20:28",
+    "Hostname": "SERVER-FILE-02",
+    "ThreatName": "PUP.Toolbar",
+    "Severity": "Low",
+    "ActionTaken": "Ignored by User"
+  },
+  {
+    "AlertID": "EDR-00314",
+    "Timestamp": "2026-12-12T21:48:57",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Backdoor.Agent",
+    "Severity": "High",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00315",
+    "Timestamp": "2026-12-12T22:17:00",
+    "Hostname": "LAPTOP-CEO-01",
+    "ThreatName": "Adware.Generic",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00316",
+    "Timestamp": "2026-12-12T22:42:54",
+    "Hostname": "WS-SALES-11",
+    "ThreatName": "Adware.BrowserModifier",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00317",
+    "Timestamp": "2026-12-12T22:55:58",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "Riskware.PSExec",
+    "Severity": "Medium",
+    "ActionTaken": "Deleted"
+  },
+  {
+    "AlertID": "EDR-00318",
+    "Timestamp": "2026-12-12T23:08:45",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "HackTool.Mimikatz",
+    "Severity": "High",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00319",
+    "Timestamp": "2026-12-12T23:39:26",
+    "Hostname": "WS-FINANCE-04",
+    "ThreatName": "PUA.CoinMiner",
+    "Severity": "Medium",
+    "ActionTaken": "Quarantined"
+  },
+  {
+    "AlertID": "EDR-00320",
+    "Timestamp": "2026-12-12T23:58:48",
+    "Hostname": "SERVER-WEB-01",
+    "ThreatName": "PUP.Optional.Bundler",
+    "Severity": "Low",
+    "ActionTaken": "Deleted"
+  }
+]
