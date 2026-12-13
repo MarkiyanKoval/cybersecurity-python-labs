@@ -20,3 +20,9 @@ labs/lab02/data/**/*_summary.csv
 .idea/
 .vscode/
 .DS_Store
+
+# ЛР3: робочий файл бази SQLite не зберігаємо
+labs/lab03/data/*.sqlite3
+labs/lab03/data/*.sqlite3-*
+labs/lab03/data/*.db
+labs/lab03/data/*.db-*
