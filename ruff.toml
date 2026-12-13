@@ -1,0 +1,11 @@
+# Налаштування Ruff відповідно до PEP-8
+line-length = 79
+target-version = "py310"
+
+[lint]
+# E/W - pycodestyle (PEP-8), F - pyflakes, I - сортування імпортів,
+# N - іменування (pep8-naming), UP - сучасний синтаксис, B - типові баги
+select = ["E", "W", "F", "I", "N", "UP", "B"]
+
+[format]
+quote-style = "double"
