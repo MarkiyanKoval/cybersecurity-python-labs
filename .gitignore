@@ -29,3 +29,7 @@ labs/lab03/data/*.db-*
 
 # ЛР4: кеш pytest
 .pytest_cache/
+
+# ЛР5: у Git зберігаємо лише один комплект результатів (run_01)
+labs/lab05/results/*
+!labs/lab05/results/run_01/
